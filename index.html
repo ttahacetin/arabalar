@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Araba Dünyası</title>
+    <style>
+     
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f0f0;
+        }
+
+      
+        .top-bar {
+            height: 50px;
+            background-color: #822c2c; 
+        }
+
+        
+        .main-container {
+            display: flex;
+            max-width: 1200px;
+            margin: 20px auto;
+            background-color: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        
+        .sidebar {
+            width: 25%;
+            background-color: #302f85;
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar-title {
+            text-align: center;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            color: #f6ad55; 
+        }
+
+        .menu-list {
+            list-style-type: none;
+        }
+
+        .menu-list li {
+            margin-bottom: 10px;
+        }
+
+        
+        .menu-link {
+            display: block;
+            padding: 12px;
+            background-color: #f6ad55; 
+            color: #2d3748; 
+            text-align: center;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .menu-link:hover {
+            background-color: #ed8936; 
+        }
+
+       
+        .content {
+            flex: 1; 
+            background-color: #faf089; 
+            padding: 30px;
+        }
+
+        .content-title {
+            color: #c05621; 
+            font-size: 2em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #c05621; 
+        }
+
+        .car-list {
+            list-style-type: none;
+        }
+
+        
+        .car-item {
+            padding: 15px;
+            margin-bottom: 15px;
+            background-color: #f6ad55; 
+            border-radius: 10px;
+            border-bottom: 2px dashed #c05621; 
+            color: #2d3748; 
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar"></div>
+
+    <div class="main-container">
+        <nav class="sidebar">
+            <h3 class="sidebar-title">Menü</h3>
+            <ul class="menu-list">
+                <li><a href="index.html" class="menu-link">Sedan Modeller</a></li>
+                <li><a href="suv.html" class="menu-link">SUV Modeller</a></li>
+                <li><a href="spor.html" class="menu-link">Spor Arabalar</a></li>
+                <li><a href="elek.html" class="menu-link">Elektrikli Araçlar</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <h2 class="content-title">Popüler Sedan Modelleri</h2>
+            <ul class="car-list">
+                <li class="car-item">Toyota Corolla - Güvenilir ve ekonomik</li>
+                <li class="car-item">Honda Civic - Sportif tasarım ve performans</li>
+                <li class="car-item">Volkswagen Passat - Konforlu ve geniş iç hacim</li>
+                <li class="car-item">BMW 3 Serisi - Sürüş keyfi ve lüks</li>
+                <li class="car-item">Mercedes-Benz C-Serisi - Prestij ve teknoloji</li>
+                <li class="car-item">Renault Megane - Şık tasarım ve verimli motorlar</li>
+                <li class="car-item">Ford Focus - Dinamik sürüş özellikleri</li>
+            </ul>
+        </main>
+    </div>
+
+</body>
+</html>
